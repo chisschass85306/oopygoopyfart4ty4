@@ -10,6 +10,14 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <svg style="position: absolute; width: 0; height: 0; pointer-events: none;">
+    <defs>
+        <filter id="mario64-ripple" color-interpolation-filters="sRGB">
+        <feImage id="ripple-map" x="0" y="0" width="100%" height="100%" preserveAspectRatio="none" result="map" />
+        <feDisplacementMap id="ripple-disp" in="SourceGraphic" in2="map" scale="0" xChannelSelector="R" yChannelSelector="G" />
+        </filter>
+    </defs>
+    </svg>
     <main>
         <textarea id="inp" spellcheck="false" autofocus></textarea>
     </main>

@@ -1,69 +1,73 @@
 body{
-            margin: 0px;
-            background-image: url(media/wood.jpg);
-            background-size: cover;
-            background-position: center;
-            background-repeat: no-repeat;
-            height: 100vh;
-            display: flex;
-            justify-content: center;
-        }
-        
-        main {
-            position: relative;
-            height: min(90vh, calc(95vw / 0.86));
-            aspect-ratio: 0.86 / 1;
-            max-width: 95vw;
-            max-height: 90vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-        }
+    margin: 0px;
+    background-image: url(media/wood.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+}
 
-        main::before,main::after {
-            content: "";
-            position: absolute;
-            inset: 0;
-            background: url(media/paper.png) center / 100% 100% no-repeat;
-            pointer-events: none;
-        }
+main {
+    position: relative;
+    height: min(90vh, calc(95vw / 0.86));
+    aspect-ratio: 0.86 / 1;
+    max-width: 95vw;
+    max-height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
 
-        main::after {
-        z-index: -1;
-        }
+main::before,main::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url(media/paper.png) center / 100% 100% no-repeat;
+    pointer-events: none;
+}
 
-        main::before {
-        z-index: -2;
-        filter: blur(2vh) brightness(0.4);
-        transform: translate(0.7vh, 1vh) scale(0.98);
-        opacity: 0.85;
-        }
+main::after {
+z-index: -1;
+}
 
-        main > textarea {
-        position: relative;
-        z-index: 1;
-        width: 94%;
-        height: 94%;
-        box-sizing: border-box;
-        padding: 5%;
-        resize: none;
-        text-align: center;
-        background-color: transparent;
-        outline: none;
-        border: none;
-        caret-color: transparent;
-        font-size: clamp(16px, 6vh, 6vw);
-        align-content: center;
-        font-family: 'IM Fell English', 'Times New Roman', Times, serif;
-        color: #302D28E5;
-        }
+main::before {
+z-index: -2;
+filter: blur(2vh) brightness(0.4);
+transform: translate(0.7vh, 1vh) scale(0.98);
+opacity: 0.85;
+}
 
-        button{
-            border: none;
-            position: absolute;
-            width: 20%;
-            height: 10%;
-            border-radius: 1vw;
-            font-size: clamp(4px, 4vh, 4vw);
-            align-self: flex-end;
-        }
+main > textarea {
+position: relative;
+z-index: 1;
+width: 94%;
+height: 94%;
+box-sizing: border-box;
+padding: 5%;
+resize: none;
+text-align: center;
+background-color: transparent;
+outline: none;
+border: none;
+caret-color: transparent;
+font-size: clamp(16px, 6vh, 6vw);
+align-content: center;
+font-family: 'IM Fell English', 'Times New Roman', Times, serif;
+color: #302D28E5;
+}
+
+button{
+    border: none;
+    position: absolute;
+    width: 20%;
+    height: 10%;
+    border-radius: 1vw;
+    font-size: clamp(4px, 4vh, 4vw);
+    align-self: flex-end;
+}
+
+#inp {
+filter: url(#mario64-ripple);
+}
